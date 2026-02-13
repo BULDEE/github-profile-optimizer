@@ -1,0 +1,10 @@
+{
+  "name": "github-profile-optimizer",
+  "version": "1.0.0",
+  "description": "Optimize your GitHub profile README with AI-powered analysis and generation",
+  "author": "BULDEE",
+  "repository": "https://github.com/BULDEE/github-profile-optimizer",
+  "license": "MIT",
+  "keywords": ["github", "profile", "readme", "optimization", "personal-branding"],
+  "claude-code-version": ">=1.0.0"
+}
